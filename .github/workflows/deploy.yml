@@ -1,9 +1,16 @@
-name: Deploy to Hostinger FTP Server
+name: Build & Deploy to Hostinger
 
 on:
   push:
     branches: ["main", "master"]
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-strood-muslim-association
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -13,24 +20,23 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
-      
+
       - name: Set up Node
         uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: 'npm'
-          
+
       - name: Install dependencies
         run: npm install
-        
+
       - name: Build
         run: npm run build
-        
-      - name: Upload to Hostinger
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+
+      - name: Deploy dist/ to deploy branch (Hostinger auto-deploy)
+        uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./dist/ 
-          server-dir: ./
+          branch: deploy
+          folder: dist
+          clean: true
+          commit-message: 'Deploy compiled site from ${{ github.sha }}'
