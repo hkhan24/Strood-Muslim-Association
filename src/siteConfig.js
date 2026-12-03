@@ -21,8 +21,6 @@ export const siteConfig = {
     date: "Every Friday",
     startTime: "12:50 PM",
     jamaatTime: "1:15 PM",
-    topic: "The various roles of a masjid",
-    imam: "Ustadh Nasir",
   },
 
   // ─── Eid Prayer (set to null to hide) ────────────────────────────
