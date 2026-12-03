@@ -5,8 +5,8 @@ import prayerHall from '../assets/images/prayer-hall.jpg';
 const galleryImages = [
   {
     src: memorialHall,
-    alt: 'Frindsbury Extra Memorial Hall — the home of Strood Muslim Association',
-    caption: 'Frindsbury Extra Memorial Hall',
+    alt: 'Wainscott Memorial Hall — the home of Strood Muslim Association',
+    caption: 'Wainscott Memorial Hall',
   },
   {
     src: prayerHall,
@@ -49,7 +49,7 @@ export default function GallerySection() {
             Our Community
           </h2>
           <p className="text-cream-300/60 text-center font-sans text-sm sm:text-base mb-14 max-w-xl mx-auto reveal">
-            Moments from our gatherings at Frindsbury Extra Memorial Hall
+            Moments from our gatherings at Wainscott Memorial Hall
           </p>
 
           {/* Gallery Grid */}

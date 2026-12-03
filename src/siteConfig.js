@@ -19,9 +19,10 @@ export const siteConfig = {
   // UPDATE THIS SECTION EVERY WEEK
   jummah: {
     date: "Every Friday",
-    startTime: "1:00 PM",
-    jamaatTime: "1:30 PM",
-    imam: "Ustadh Ismail Zubair",
+    startTime: "12:50 PM",
+    jamaatTime: "1:15 PM",
+    topic: "The various roles of a masjid",
+    imam: "Ustadh Nasir",
   },
 
   // ─── Eid Prayer (set to null to hide) ────────────────────────────
@@ -35,18 +36,18 @@ export const siteConfig = {
 
   // ─── Location ────────────────────────────────────────────────────
   location: {
-    venueName: "Frindsbury Extra Memorial Hall",
-    addressLine1: "Holly Road, Wainscott",
+    venueName: "Wainscott Memorial Hall",
+    addressLine1: "16-18 Holly Rd, Wainscott",
     addressLine2: "Rochester, Kent",
     postcode: "ME2 4LG",
     mapsQuery:
-      "Frindsbury+Extra+Memorial+Hall,+Holly+Road,+Wainscott,+Rochester,+Kent,+ME2+4LG",
+      "Wainscott+Memorial+Hall,+16-18+Holly+Rd,+Wainscott,+Rochester,+ME2+4LG",
   },
 
   // ─── Contact ─────────────────────────────────────────────────────
   contact: {
     whatsapp: { display: "07535 140301", raw: "07535140301" },
-    phone: { display: "07497 212535", raw: "07497212535" },
+    phone: { display: "07889 429446", raw: "07889429446" },
     whatsappGroup: "https://chat.whatsapp.com/EmHqWvQqnFwJsaVZIVOWCQ",
   },
 
@@ -72,7 +73,7 @@ export const siteConfig = {
     heading: "Our Beginning",
     paragraphs: [
       "Founded in May 2026, the Strood Muslim Association was born from a simple yet powerful idea — that the Muslim community in Strood and the surrounding Medway towns deserves a welcoming, accessible space for congregational worship.",
-      "What began as a small gathering for Jummu'ah prayer has quickly grown into a vibrant community. Every Friday, we come together at Frindsbury Extra Memorial Hall to pray, reflect, and strengthen our bonds as neighbours, families, and friends.",
+      "What began as a small gathering for Jummu'ah prayer has quickly grown into a vibrant community. Every Friday, we come together at Wainscott Memorial Hall to pray, reflect, and strengthen our bonds as neighbours, families, and friends.",
       "We are more than a prayer service — we are a community taking its first steps together, guided by the needs and aspirations of every member who walks through our doors.",
     ],
   },
